@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <!-- Subtle blueprint grid lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2">
+    <line x1="128" y1="0" x2="128" y2="512" />
+    <line x1="256" y1="0" x2="256" y2="512" />
+    <line x1="384" y1="0" x2="384" y2="512" />
+    <line x1="0" y1="128" x2="512" y2="128" />
+    <line x1="0" y1="256" x2="512" y2="256" />
+    <line x1="0" y1="384" x2="512" y2="384" />
+  </g>
+  <!-- Cable-stayed bridge tower & span emblem -->
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Tower -->
+    <path d="M256 96 L220 356 M256 96 L292 356" stroke-width="22" />
+    <line x1="256" y1="96" x2="256" y2="356" stroke-width="14" stroke="#BFDBFE" />
+    <!-- Stay cables -->
+    <line x1="256" y1="136" x2="110" y2="310" stroke-width="8" stroke="#93C5FD" />
+    <line x1="256" y1="184" x2="152" y2="310" stroke-width="8" stroke="#93C5FD" />
+    <line x1="256" y1="136" x2="402" y2="310" stroke-width="8" stroke="#93C5FD" />
+    <line x1="256" y1="184" x2="360" y2="310" stroke-width="8" stroke="#93C5FD" />
+    <!-- Deck -->
+    <line x1="88" y1="316" x2="424" y2="316" stroke-width="22" />
+    <!-- Foundation base -->
+    <line x1="176" y1="376" x2="336" y2="376" stroke-width="20" stroke="#DBEAFE" />
+  </g>
+</svg>

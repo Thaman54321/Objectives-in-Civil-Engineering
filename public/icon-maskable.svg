@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGradM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <!-- Full bleed background for Android maskable crop -->
+  <rect width="512" height="512" fill="url(#bgGradM)" />
+  <!-- Centered emblem inside 72% safe zone (approx 14% padding on all sides) -->
+  <g transform="translate(72, 72) scale(0.72)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 96 L220 356 M256 96 L292 356" stroke-width="24" />
+    <line x1="256" y1="96" x2="256" y2="356" stroke-width="14" stroke="#BFDBFE" />
+    <line x1="256" y1="136" x2="110" y2="310" stroke-width="9" stroke="#93C5FD" />
+    <line x1="256" y1="184" x2="152" y2="310" stroke-width="9" stroke="#93C5FD" />
+    <line x1="256" y1="136" x2="402" y2="310" stroke-width="9" stroke="#93C5FD" />
+    <line x1="256" y1="184" x2="360" y2="310" stroke-width="9" stroke="#93C5FD" />
+    <line x1="88" y1="316" x2="424" y2="316" stroke-width="24" />
+    <line x1="176" y1="376" x2="336" y2="376" stroke-width="22" stroke="#DBEAFE" />
+  </g>
+</svg>

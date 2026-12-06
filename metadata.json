@@ -1,0 +1,6 @@
+{
+  "name": "Objectives in Civil Engineering App",
+  "description": "Practice civil engineering objective mock tests across core disciplines, featuring a shuffled 10-question Concrete Technology exam and 15 engineering quotes. Developed by Thaman Bahadur Khadka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
