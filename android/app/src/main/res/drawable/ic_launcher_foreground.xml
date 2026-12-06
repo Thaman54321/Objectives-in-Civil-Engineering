@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stay cables -->
+    <path
+        android:pathData="M54,32L28,66M54,41L36,66M54,32L80,66M54,41L72,66"
+        android:strokeWidth="2"
+        android:strokeColor="#93C5FD"
+        android:strokeLineCap="round" />
+    <!-- Center tower pylon -->
+    <path
+        android:pathData="M54,24L54,75"
+        android:strokeWidth="2.8"
+        android:strokeColor="#BFDBFE"
+        android:strokeLineCap="round" />
+    <!-- A-frame tower legs -->
+    <path
+        android:pathData="M54,24L47,75M54,24L61,75"
+        android:strokeWidth="4.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Bridge deck -->
+    <path
+        android:pathData="M24,67L84,67"
+        android:strokeWidth="4.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Foundation base -->
+    <path
+        android:pathData="M39,79L69,79"
+        android:strokeWidth="3.8"
+        android:strokeColor="#DBEAFE"
+        android:strokeLineCap="round" />
+</vector>
